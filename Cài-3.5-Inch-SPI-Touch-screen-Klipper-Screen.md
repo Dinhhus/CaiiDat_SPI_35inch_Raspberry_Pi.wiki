@@ -20,3 +20,7 @@ Nếu touch không được thì quay
 
 [https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Touch_issues/?h=touchscreen](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Touch_issues/?h=touchscreen)
 
+Nếu khởi động lại mất cài đặt thì làm như sau
+
+<img width="872" height="904" alt="image" src="https://github.com/user-attachments/assets/51a36702-6c46-4adf-840d-0a9b5edd35c8" />
+
