@@ -34,27 +34,3 @@ sudo ./LCD35-show
 
 Reboot: After the installation, your Raspberry Pi will reboot, and the display should be active.
 
-Calibrating the Touchscreen
-
-Once the display is working, you might need to calibrate the touch functionality.
-
-Install Calibration Tool: Use the following commands to install the calibration tool:
-
- sudo apt-get install -y xinput-calibrator
-
-Run the Calibration Tool: After installation, run the tool to calibrate your touch display: 
-
-sudo xinput_calibrator
-
-Follow On-Screen Instructions: Follow the instructions on the screen to complete the calibration process.
-
-Switching Back to HDMI
-
-After setting up the LCD display, the HDMI port might not function properly. Here’s how to switch back to HDMI:
-
-Open Terminal: Open the terminal on your Raspberry Pi.
-
-Execute Command: Run the following command to switch the display output back to HDMI: 
-sudo ./LCD-hdmi
-
-Reboot: Reboot your Raspberry Pi to apply the changes.
