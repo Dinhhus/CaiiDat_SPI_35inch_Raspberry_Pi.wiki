@@ -1,3 +1,17 @@
+# Làm Như sau
+
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+`git clone https://github.com/goodtft/LCD-show.git`
+
+`cd LCD-show/` 
+
+`sudo chmod +x LCD35-show `
+
+`sudo ./LCD35-show`
+
 [Welcome to the CaiiDat_SPI_35inch_Raspberry_Pi wiki!
 ](https://www.youtube.com/watch?v=LfoMkDJx4Ls)
 
