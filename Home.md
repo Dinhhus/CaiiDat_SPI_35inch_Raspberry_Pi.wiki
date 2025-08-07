@@ -1,6 +1,9 @@
-# Làm Như sau
 
-## Bước 1:
+<img width="356" height="279" alt="image" src="https://github.com/user-attachments/assets/90e4dc3e-88a1-4ae2-8330-28f6e449f02a" />
+
+# Làm Như sau: 
+
+## Bước 1: Cài drive
 
 `sudo apt-get update`
 
@@ -17,7 +20,19 @@
 `sudo reboot`
 
 =====================
-## Bước 2: Sửa touch bi lộn ngược
+
+## Bước 2: Cài Klipper Screen (Nếu không phải klipper thì không làm - Thay bằng cài Xserver - Chưa thử)
+
+<img width="779" height="674" alt="image" src="https://github.com/user-attachments/assets/bcc13e43-751a-4d2f-80e8-c39afcde916f" />
+
+`sudo nano /boot/firmware/config.txt`
+
+`dtoverlay=piscreen,drm`
+
+`sudo reboot`
+=====================
+
+## Bước 3: Sửa touch bi lộn ngược
 
 <img width="854" height="894" alt="image" src="https://github.com/user-attachments/assets/16a24411-5ae0-4996-a424-29704abfd763" />
 
