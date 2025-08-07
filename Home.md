@@ -22,7 +22,7 @@
 <img width="854" height="894" alt="image" src="https://github.com/user-attachments/assets/16a24411-5ae0-4996-a424-29704abfd763" />
 
 
-
+# Tham Khảo
 
 
 [Welcome to the CaiiDat_SPI_35inch_Raspberry_Pi wiki!
