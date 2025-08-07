@@ -1,5 +1,7 @@
 # Làm Như sau
 
+## Bước 1:
+
 `sudo apt-get update`
 
 `sudo apt-get upgrade`
@@ -11,6 +13,17 @@
 `sudo chmod +x LCD35-show `
 
 `sudo ./LCD35-show`
+
+`sudo reboot`
+
+=====================
+## Bước 2: Sửa touch bi lộn ngược
+
+<img width="854" height="894" alt="image" src="https://github.com/user-attachments/assets/16a24411-5ae0-4996-a424-29704abfd763" />
+
+
+
+
 
 [Welcome to the CaiiDat_SPI_35inch_Raspberry_Pi wiki!
 ](https://www.youtube.com/watch?v=LfoMkDJx4Ls)
