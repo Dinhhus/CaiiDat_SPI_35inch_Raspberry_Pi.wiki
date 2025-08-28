@@ -5,7 +5,7 @@
 
 ## Bước 1: Cài drive
 
-`sudo apt-get update`
+    sudo apt-get update`
 
 `sudo apt-get upgrade`
 
