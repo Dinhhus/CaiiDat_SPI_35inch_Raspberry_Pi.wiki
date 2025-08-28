@@ -38,7 +38,8 @@
 ## Bước 3: Sửa touch bi lộn ngược
     sudo nano /usr/share/X11/xorg.conf.d/45-evdev.conf
 
-Tìm phần dưới và thêm dòng bôi đen
+Tìm phần dưới và thêm dòng bôi đen:
+    Option "TransformationMatrix" "0 -1 1 1 0 0 0 0 1"
 
 <img width="636" height="312" alt="image" src="https://github.com/user-attachments/assets/b0fc50b8-9a9b-4791-bb4d-5705f6f9eab2" />
 
