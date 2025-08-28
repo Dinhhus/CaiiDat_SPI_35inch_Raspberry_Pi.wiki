@@ -30,6 +30,9 @@
     dtoverlay=piscreen,drm
 
     sudo reboot
+
+### AutoStart KlipperScreen
+    sudo systemctl enable KlipperScreen.service
 =====================
 
 ## Bước 3: Sửa touch bi lộn ngược
