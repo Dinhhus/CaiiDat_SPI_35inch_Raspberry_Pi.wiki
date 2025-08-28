@@ -5,19 +5,19 @@
 
 ## Bước 1: Cài drive
 
-    sudo apt-get update`
+    sudo apt-get update
 
-    sudo apt-get upgrade`
+    sudo apt-get upgrade
 
-    git clone https://github.com/goodtft/LCD-show.git`
+    git clone https://github.com/goodtft/LCD-show.git
 
-    cd LCD-show/` 
+    cd LCD-show/
 
-    sudo chmod +x LCD35-show `
+    sudo chmod +x LCD35-show
 
-    sudo ./LCD35-show`
+    sudo ./LCD35-show
 
-    sudo reboot`
+    sudo reboot
 
 =====================
 
@@ -25,11 +25,11 @@
 
 <img width="779" height="674" alt="image" src="https://github.com/user-attachments/assets/bcc13e43-751a-4d2f-80e8-c39afcde916f" />
 
-    sudo nano /boot/firmware/config.txt`
+    sudo nano /boot/firmware/config.txt
 
-    dtoverlay=piscreen,drm`
+    dtoverlay=piscreen,drm
 
-    sudo reboot`
+    sudo reboot
 =====================
 
 ## Bước 3: Sửa touch bi lộn ngược
